@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Control Z — Equipo de Desarrollo</title>
+<link rel="icon" href="icon.jpeg">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Sora:wght@300;400;500;600;700&display=swap');
 
@@ -238,6 +239,32 @@ details[open] summary::after{ transform:rotate(45deg); }
 }
 .rotate-note b{ color:var(--purple); }
 
+#alcance .modules-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  width: 100%;
+}
+
+#alcance .project-shell {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  #alcance .modules-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  #alcance .modules-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
 /* ---------- Project ---------- */
 .project-shell{ max-width:1100px; margin:0 auto; }
 .compare{
@@ -363,6 +390,35 @@ footer{ padding:100px 6vw 60px; text-align:center; position:relative; }
   <circle class="dot" cx="650" cy="17" r="3"/>
   <circle cx="1000" cy="17" r="4"/>
 </svg>
+
+<section id="alcance">
+  <div class="section-head0">
+    <div class="kicker">00 · Nuestra Empresa</div>
+    <h2>Filosofía Institucional</h2>
+  </div>
+
+  <div class="project-shell">
+    <div class="modules-grid">
+      <div class="module-card">
+        <div class="module-num">01</div>
+        <h5>Misión</h5>
+        <p>Impulsar la formación académica y profesional en la Ingeniería de Sistemas mediante la integración de código eficiente, lógica estructurada y herramientas tecnológicas avanzadas, proporcionando una plataforma que optimice el aprendizaje y desarrolle soluciones de alto impacto para la comunidad estudiantil.</p>
+      </div>
+      <div class="module-card">
+        <div class="module-num">02</div>
+        <h5>Visión</h5>
+        <p>Consolidarnos como la plataforma referente en gestión e innovación tecnológica universitaria, liderando la transformación digital de nuestros estudiantes y preparando a los futuros ingenieros de sistemas para responder con solvencia a los desafíos tecnológicos globales.</p>
+      </div>
+      <div class="module-card">
+        <div class="module-num">03</div>
+        <h5>Objetivo</h5>
+        <p>Diseñar e implementar un entorno integral de herramientas digitales que facilite el acceso a recursos académicos, automatice procesos de gestión y potencie las habilidades de programación y lógica en los estudiantes de Ingeniería de Sistemas.</p>
+      </div>
+    </div>
+
+    <div class="scope-rule">Regla de alcance: priorizar lo <b>obligatorio</b>, validar cada módulo por sprint y mantener trazabilidad entre historias, tareas y entregables.</div>
+  </div>
+</section>
 
 <!-- ABOUT -->
 <section id="equipo">
@@ -610,7 +666,7 @@ footer{ padding:100px 6vw 60px; text-align:center; position:relative; }
 <!-- FOOTER -->
 <footer>
   <div class="motto-label">Lema del equipo</div>
-  <p class="motto">Todo error tiene un <span>Ctrl+Z</span>. Nosotros construimos el redo.</p>
+  <p class="motto">Todo error tiene un <span>Ctrl+Z</span>. Nosotros construimos el resto.</p>
   <p class="commit">Compromiso: construir una solución funcional, documentada y defendible, cumpliendo el alcance mínimo y las evidencias Scrum.</p>
   <div class="foot-bottom">
     <span class="z">CTRL Z</span>
